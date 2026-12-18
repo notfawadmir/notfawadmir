@@ -304,27 +304,7 @@ home_lab:
 operating_system: Kali Linux
 coffee: mission-critical
 ```
-
----
-
-## `$ cat /certs/verified`
-
-<div align="center">
-
-### 🏅 Certifications
-
-<a href="https://www.credly.com/badges/e79e2be1-d5cc-4cf2-b54f-2c1f1a781bdb/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Introduction to Cybersecurity — Cisco" width="160"/>
-</a>
-
-<br/><br/>
-
-[![Credly](https://img.shields.io/badge/Credly-View_All_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/notfawadmir)
-
-</div>
-
----
-
+<!-- 
 ## `$ git log --oneline` — GitHub Activity
 
 <div align="center">
@@ -338,6 +318,7 @@ coffee: mission-critical
 </div>
 
 ---
+-->
 
 ## `$ curl -O fawad.mir/cv`
 
